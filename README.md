@@ -35,9 +35,13 @@ Corrected data, analysis code, results, and figures from a re-analysis of the or
 
 Tagged as the release `response-analysis` on GitHub.
 
+### `reaudit-analysis/`
+
+Full re-audit of the original dataset requested during review of the reply: every original row rechecked against its source paper, the corrected dataset, a breakdown of errors by study and type, and the reanalysis (four datasets, metafor and MCMCglmm, color-class moderator and MCMC diagnostics). This folder is self-contained. See `reaudit-analysis/README.md` for details.
+
 ## Reproducibility
 
-Set your R working directory to the root of this repository. All scripts in `R Files/` and `response-analysis/scripts/` use paths relative to the repo root.
+Set your R working directory to the root of this repository. All scripts in `R Files/`, `response-analysis/scripts/` and `reaudit-analysis/scripts/` use paths relative to the repo root.
 
 ### Package versions
 

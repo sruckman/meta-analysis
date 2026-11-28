@@ -1,0 +1,17 @@
+measure,count
+Studies audited,76
+Studies with no error,24
+Studies with at least one error,52
+  with a sign error,15
+  with a statistic/value/behavior error,24
+  with an N or df error,26
+"    N/df A: reported acts/trials/groups, not animals",10
+    N/df B: N or df not stated; inferred from design,7
+    N/df C: test N only in df or a table,3
+    N/df D: stated plainly,6
+Studies where first reply already fixed an error,7
+Rows (170 original + 4 conceded + 1 split Pryke & Griffith row),175
+  rows matching,56
+  rows corrected,82
+  rows removed,37
+Rows still needing a decision,0

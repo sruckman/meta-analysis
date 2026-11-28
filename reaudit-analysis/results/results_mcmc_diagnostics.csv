@@ -1,0 +1,21 @@
+"dataset","component","posterior_mean","lower_95","upper_95","eff_samp","P_r_positive"
+"main","intercept (Fisher Z)",0.1901,-0.2892,0.6806,2500,0.827
+"main","animal",0.1883,5.523e-07,0.6375,2500,NA
+"main","Authors",0.06575,2.357e-07,0.1653,2259,NA
+"main","SE_Z:SE_Z.units",0.2179,3.347e-08,1.133,2500,NA
+"main","units",0.2888,0.1943,0.389,2500,NA
+"main_plus_added","intercept (Fisher Z)",0.1888,-0.3173,0.7192,2651,0.807
+"main_plus_added","animal",0.2339,2.876e-05,0.6804,2500,NA
+"main_plus_added","Authors",0.0808,5.143e-08,0.1724,2500,NA
+"main_plus_added","SE_Z:SE_Z.units",0.09707,1.23e-09,0.4524,2286,NA
+"main_plus_added","units",0.2038,0.1593,0.2495,2500,NA
+"main_no_domestic","intercept (Fisher Z)",0.1639,-0.6425,0.8405,2360,0.746
+"main_no_domestic","animal",0.3459,1.784e-10,1.068,2500,NA
+"main_no_domestic","Authors",0.03558,8.968e-08,0.1173,2500,NA
+"main_no_domestic","SE_Z:SE_Z.units",0.1378,2.024e-08,0.6409,2500,NA
+"main_no_domestic","units",0.295,0.2061,0.3908,2500,NA
+"main_plus_added_no_domestic","intercept (Fisher Z)",0.1644,-0.6786,1.051,2500,0.693
+"main_plus_added_no_domestic","animal",0.5206,5.42e-06,1.237,2500,NA
+"main_plus_added_no_domestic","Authors",0.03231,3.065e-08,0.1068,2270,NA
+"main_plus_added_no_domestic","SE_Z:SE_Z.units",0.06957,8.641e-09,0.3117,2500,NA
+"main_plus_added_no_domestic","units",0.2071,0.1638,0.2537,2500,NA

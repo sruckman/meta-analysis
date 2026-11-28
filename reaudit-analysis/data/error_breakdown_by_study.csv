@@ -1,0 +1,77 @@
+Study,original_rows,rows_matching,rows_corrected,rows_removed,any_error,error_types,sign_error,statistic_value_behavior_error,N_df_findability,N_df_detail,first_reply_already_fixed,what_changed
+Andrews and Summers 1996,2,1,1,0,yes,statistic/value/behavior,,omnibus F,,,,"replaced omnibus F(5,53) = 16.393 with figure means"
+Balzarini et al 2017,2,0,2,0,yes,N/df,,,D: stated plainly,df1 2 -> 1,,df1 2 -> 1 | df1 2 -> 1; sign not reported
+Barlow and Siri 1994,1,0,1,0,yes,N/df,,,C: test N only in df or a table,"36 -> 29, only in df 1,27",,Sample.Size 36 -> 29
+Barron et al 2015,1,0,1,0,yes,statistic/value/behavior; N/df,,omnibus F,D: stated plainly,N in figure legend (48 -> 41),,F 3.18 (3-group omnibus) -> 4.03 pairwise; N 48 -> 41
+Baube 1997,1,0,1,0,yes,N/df,,,C: test N only in df or a table,"170 -> 66, table column",,Sample.Size 170 -> 66 (white light only)
+Beck et al 2018,2,0,2,0,yes,sign; statistic/value/behavior; N/df,yes,full-model F instead of final model,B: N or df not stated; inferred from design,N from model df (67 -> 38),,"full-model F (Table A2, df 1,30) -> final-model F (Table 1, df 1,31); N 67 -> 38; sign positive -> negative"
+Beeching et al 1998,4,4,0,0,no,,,,,,,
+Bieri et al 2024,2,1,1,0,no,,,,,,,none (original printed test kept) | sign positive -> negative
+Boerner and Kruger 2009,2,0,3,0,yes,statistic/value/behavior,,"aggression toward a predator, not a conspecific",,,,original rows (aggression toward an eagle owl = predator) replaced
+Brace 1981,3,0,3,0,yes,statistic/value/behavior,,"values were size effects, not color",,,,original values were SIZE effects (Table 3) -> replaced
+Brown and Lattanzio 2018,1,0,1,0,yes,N/df,,,B: N or df not stated; inferred from design,contests vs individuals unclear (20 -> 40 individuals),,Sample.Size 20 -> 30
+Bruinje et al 2019,1,0,1,0,yes,N/df,,,"A: reported acts/trials/groups, not animals",267 acts -> 34 lizards,,Sample.Size 267 -> 34
+Carola et al 2014,1,0,2,0,yes,sign,yes,,,,,SIGN FLIPPED to positive; Color1/Color3 swapped | SIGN FLIPPED to positive; Color1/Color3 swapped (row only in corrected file)
+Chaine and Lyon 2008,3,2,1,0,yes,N/df,,,C: test N only in df or a table,"94 -> 39, only in F4,34",,Sample.Size 94 -> 39
+Clement et al 2005,1,0,1,0,no,,,,,,,means 0.732/0.382 -> 0.707/0.369 (text values); SDs essentially unchanged
+Collins and Houtman 1999,2,0,2,0,yes,sign,yes,,,,,t 0.28 -> means; sign now negative | t 1.09 -> means; sign now negative
+Crothers and Cummings 2015,1,0,1,0,yes,N/df,,,"A: reported acts/trials/groups, not animals",21 -> 19 trials,,Sample.Size 21 -> 19
+Crothers et al 2011,1,0,1,0,yes,N/df,,,D: stated plainly,N = 57 printed with the test (75 -> 57),,Sample.Size 75 -> 57
+Dale and Slagsvold 1996,1,0,0,1,yes,statistic/value/behavior,,"stimulus-color test, not focal color",,,,original t 2.61 was this stimulus-color z
+Deckel and Jevitts 1997,4,0,4,0,yes,N/df,,,"A: reported acts/trials/groups, not animals",100 trials -> 10 males,,Sample.Size 100 -> 10
+Dickerson et al 2020,3,1,2,0,yes,sign,yes,,,,,SIGN FLIPPED to positive (winners darker)
+Dijkstra et al 2009a,1,0,1,0,yes,N/df,,,"A: reported acts/trials/groups, not animals",24 -> 14 assemblages,,Color1/Color3 swapped (red now positive pole); N 24 -> 14 assemblages
+Dijkstra et al 2009b,1,0,1,2,yes,statistic/value/behavior,,omnibus Friedman test,,,,"replaces Friedman chi2 9.5 (df 2, 3-group omnibus)"
+Franklin et al 2019,1,0,0,1,yes,statistic/value/behavior,,"strike force with no opponent, not aggression",,,,
+Hooper et al 2006,1,0,1,0,yes,sign,yes,,,,,F 8.11 (pooled over model types) -> same-color means; SIGN now negative
+Horth 2003,1,0,1,0,yes,statistic/value/behavior,,chasing females (courtship),,,,"original t 2.74 was time chasing FEMALES (mating behavior, wrong sex) -> replaced with male-male chases"
+Horton et al 2012,4,1,3,0,yes,sign,yes,,,,,"SIGN FLIPPED (PC1 is inverted for male vocal score) | n1/n2 swapped (WS females n = 17, TS n = 14)"
+Horton et al 2014,1,0,1,0,yes,sign,yes,,,,,t 4.2 -> means; SIGN now negative
+Huhta and Alatalo 1993,6,2,4,0,yes,sign,yes,,,,,SIGN FLIPPED | none (two reversals cancel)
+Jawor et al 2004,1,0,1,0,yes,N/df,,,D: stated plainly,df 21 -> 20,,df1 21 -> 20
+Karlsson et al 2011,4,4,0,0,no,,,,,,,
+Kim et al 2010,1,1,0,0,no,,,,,,,
+Kingma et al 2008,4,2,2,0,yes,sign,yes,,,,,SIGN FLIPPED (distance is reverse coded) | SIGN FLIPPED (latency is reverse coded)
+Korsten et al 2007,1,1,0,0,no,,,,,,,
+Korzan et al 2008,1,1,0,0,no,,,,,,,
+Lehtonen 2014,2,2,0,0,no,,,,,,,
+Leitao et al. 2015,4,2,2,0,yes,statistic/value/behavior,,throat and breast values swapped,,,,throat/breast values were swapped in original labels
+Leitao et al. 2019,4,0,1,3,yes,sign; N/df,yes,,B: N or df not stated; inferred from design,23 + 19 birds minus 4 (64 -> 38),,SIGN FLIPPED (blue treatment more aggressive) | SIGN FLIPPED (grey treatment more aggressive) | Sample.Size 64 -> 38
+Mafli et al 2011,1,1,0,0,no,,,,,,,
+Martin and Hengstebeck 1981,9,0,1,3,yes,statistic/value/behavior; N/df,,omnibus F; df-6 encounter-type chi2,"A: reported acts/trials/groups, not animals",74 observation sets -> 19,yes,"original rows 2-9 (Table IV encounter-type chi2, df 6) replaced | replaces F(2,17) = 3.80 (3-group omnibus on bout length)"
+McDonald et al 2001,4,4,0,0,no,,,,,,,
+McElroy et al 2007,1,0,0,1,yes,statistic/value/behavior; N/df,,"undirected displays, not aggression",B: N or df not stated; inferred from design,N from df + groups (43 -> 37),,df2 32 kept; N 43 -> 37
+McGraw et al 2003,1,0,1,1,yes,N/df,,,D: stated plainly,df2 42 -> 40,,df2 42 -> 40; same statistic as original | replaces original F 4.05 (see MG03-2)
+McGraw et al 2007,1,0,1,0,yes,statistic/value/behavior; N/df,,Wilcoxon z entered as t,"A: reported acts/trials/groups, not animals",9 dyads = 18 birds,,t -1.72 (was a Wilcoxon z) -> chi2; N 16 -> 18
+Moore and Martin 2016,1,0,1,0,yes,N/df,,,"A: reported acts/trials/groups, not animals",155 contests -> ~60 birds,,Sample.Size 155 contests -> ~60 individuals
+Naretto et al 2023,1,0,3,0,yes,statistic/value/behavior; N/df,,omnibus F,D: stated plainly,paper states 48 (46 -> 48),yes,"replaces omnibus F added in prior corrections (round 2) | replaces omnibus F added in prior corrections (round 3) | replaces omnibus F(2,45) = 6.88 (entered as -6.88); prior correction set N = 48"
+Nie et al 2019,2,0,2,0,yes,statistic/value/behavior; N/df,,SD taken from the wrong behavior,"A: reported acts/trials/groups, not animals","pens, not hens",,original used G1 vs G6 | red SD 45.57 was the B2 SD (should be 12.89); original used G1 vs G6
+O'Connor et al 1999,1,1,0,1,no,,,,,,,none (this was the original row) | replaces original r = -0.23 (winners' correlation)
+O'Connor et al 2011,2,0,1,1,yes,sign,yes,,,,,SIGN FLIPPED (higher luminance = lighter comb)
+Omar 2024,1,1,0,0,no,,,,,,,
+Petrocelli et al 2015,1,1,0,0,no,,,,,,,
+Podberscek and Serpell 1996,10,0,0,10,yes,statistic/value/behavior,,Mann-Whitney Z entered as t,,,yes,t -> chi2 = Z^2 | t -> chi2 = Z^2; N 428 -> 426
+Prkye et al 2001,4,3,1,0,yes,sign,yes,,,,,SIGN FLIPPED (brightness)
+Pryke and Griffith 2009,1,0,2,0,yes,sign; statistic/value/behavior; N/df,yes,mount F with wrong sex/df instead of feeder-interaction F,B: N or df not stated; inferred from design,6 females did not return (76 -> 74),,"feeder-interaction F (original measure); original row had mount F 14.32 with male df | male feeder-interaction F; original row used the male df (1,75), so both sexes entered (author decision)"
+Reiter et al 2014,1,0,1,0,yes,statistic/value/behavior,,Mann-Whitney z entered as t,,,,t 2.51 -> chi2 = z^2
+Renn et al 2012,1,1,0,0,no,,,,,,,
+Robertson and Rosenblum 2010,1,0,0,1,no,,,,,,yes,figure re-read (original 27.528 +/- 17.73 vs 17.913 +/- 16.89)
+Rodriguez-Barreto et al 2019,1,0,0,1,no,,,,,,,
+Rose and Soole 2020,1,0,1,0,yes,statistic/value/behavior,,omnibus F,,,yes,"F(4,40) 6.45 -> slope t 2.09"
+Rudh et al 2013,1,1,0,0,no,,,,,,,
+Seaver and Hurd 2017,4,4,1,0,no,,,,,,,bite means re-read (original 325.0 / 457.5) and error bars were entered as SD; they are SE | error bars were entered as SD; they are SE | from prior corrections (Seaver row 5)
+Seddon and Hews 2016,7,0,7,0,yes,N/df,,,B: N or df not stated; inferred from design,df never printed (14 -> 28),,df 14 -> 28 | df 14 -> 28; P 0.035 -> 0.019
+Seddon and Hews 2017,1,0,1,0,yes,N/df,,,B: N or df not stated; inferred from design,75 trials minus 7 discarded (78 -> 68),,Sample.Size 78 -> 68
+Stapley 2006,1,1,0,0,no,,,,,,,
+Suter and Huntingford 2002,1,1,0,0,no,,,,,,,
+Taylor and Lattanzio 2016,1,1,0,0,no,,,,,,,
+Tinghitella et al 2015,2,0,1,1,yes,statistic/value/behavior,,opponent-color allocation test,,,,original row excluded | replaces Table 2 allocation F 25.55 (opponent-color bias)
+Tinghitella et al 2018,2,0,2,0,yes,sign; statistic/value/behavior; N/df,yes,"trial-type comparison, not color","A: reported acts/trials/groups, not animals",20 -> 77 trials,,Sample.Size 20 -> 77; sign now negative (red won more) | replaces 3-trial-type chi2(2) = 2.18 with same-color means
+Titone et al 2018,1,0,1,0,yes,N/df,,,"A: reported acts/trials/groups, not animals",30 -> 32 lizards,,N 30 -> 32 (16 neutral-arena trials)
+Vercken and Clobert 2008,3,0,1,2,yes,statistic/value/behavior,,stress measure and opponent-color test,,,,original row excluded | pole flipped to orange = positive (original Color3 = yellow)
+Williams et al 2012,1,1,0,0,no,,,,,,,
+Yang et al 2018,8,0,0,8,yes,statistic/value/behavior,,intruder-color tests,,,yes,excluded
+Yewers et al 2016,1,0,1,0,yes,statistic/value/behavior,,omnibus F,,,,"replaces omnibus F(3,28.5) = 2.94"
+Yong et al 2015,3,3,0,0,no,,,,,,,sign unknown (original +)
+Yong et al 2018,2,1,1,0,no,,,,,,,"label fixed: original said 'bite rate', this is spine chroma | none (P printed as 0.127 in paper)"
+Zinzow-Kramer et al 2015,8,6,2,0,yes,sign,yes,,,,yes,"reverse coded (means negated), as in first-reply corrections"
