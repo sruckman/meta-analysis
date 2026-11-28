@@ -1,0 +1,5 @@
+"dataset","egger_intercept","egger_intercept_p","egger_slope","egger_slope_p","trimfill_k_added","trimfill_side"
+"main",-2.871,0.0006795,0.3797,0.0009041,62,FALSE
+"main_plus_added",-3.55,2.668e-10,0.4652,3.96e-10,107,FALSE
+"main_no_domestic",-3.132,0.000422,0.4411,0.0002076,56,FALSE
+"main_plus_added_no_domestic",-3.761,5.516e-11,0.5218,6.122e-12,101,FALSE

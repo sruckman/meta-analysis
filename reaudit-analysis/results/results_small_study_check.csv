@@ -1,0 +1,9 @@
+"dataset","model","slope","lower","upper","p"
+"main","sqrt(1/n) alone",-1.535,-3.011,-0.058,0.042
+"main","sqrt(1/n) + statistic type",-1.295,-2.849,0.259,0.102
+"main_plus_added","sqrt(1/n) alone",-1.061,-2.203,0.081,0.069
+"main_plus_added","sqrt(1/n) + statistic type",-0.506,-1.657,0.645,0.389
+"main_no_domestic","sqrt(1/n) alone",-1.12,-2.776,0.536,0.185
+"main_no_domestic","sqrt(1/n) + statistic type",-0.79,-2.555,0.976,0.381
+"main_plus_added_no_domestic","sqrt(1/n) alone",-0.812,-2.064,0.44,0.204
+"main_plus_added_no_domestic","sqrt(1/n) + statistic type",-0.168,-1.429,1.092,0.794

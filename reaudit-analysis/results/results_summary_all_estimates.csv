@@ -1,0 +1,12 @@
+"group","label","r","lower","upper"
+"Ruckman et al. 2024","Original (MCMCglmm), k = 169",0.243,0.044,0.444
+"Sánchez-Tójar & D'Amelio 2026","Corrected calculations (metafor), k = 169",0.218,0.078,0.359
+"Sánchez-Tójar & D'Amelio 2026","After 15% validation (metafor), k = 147",0.191,0.057,0.324
+"This re-audit","Main (metafor), k = 138",0.173,-0.042,0.388
+"This re-audit","Main (MCMCglmm), k = 138",0.188,-0.281,0.592
+"This re-audit","Main + added (metafor), k = 239",0.163,-0.04,0.366
+"This re-audit","Main + added (MCMCglmm), k = 239",0.187,-0.307,0.616
+"This re-audit","Main, no domesticated/non-visual (metafor), k = 125",0.154,-0.057,0.364
+"This re-audit","Main, no domesticated/non-visual (MCMCglmm), k = 125",0.162,-0.567,0.686
+"This re-audit","Main + added, no domesticated/non-visual (metafor), k = 225",0.142,-0.053,0.337
+"This re-audit","Main + added, no domesticated/non-visual (MCMCglmm), k = 225",0.163,-0.591,0.782

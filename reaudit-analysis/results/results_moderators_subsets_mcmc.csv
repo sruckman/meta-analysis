@@ -1,0 +1,61 @@
+"analysis","kind","term","k","r","lower","upper","P_positive","DIC","delta_DIC_vs_random_only"
+"Aggression","moderator","AggressionDirect",138,0.227,-0.208,0.609,0.888,249.171,1.889
+"Aggression","moderator","AggressionIndirect",138,0.129,-0.267,0.571,0.731,249.171,1.889
+"Sex","moderator","Sexboth",138,0.036,-0.534,0.504,0.563,249.812,2.529
+"Sex","moderator","Sexfemales",138,0.109,-0.409,0.607,0.649,249.812,2.529
+"Sex","moderator","Sexmales",138,0.289,-0.255,0.677,0.904,249.812,2.529
+"Sex","moderator","Sexpair",138,0.109,-0.69,0.804,0.568,249.812,2.529
+"Plasticity","moderator","PlasticityNo",138,0.23,-0.254,0.61,0.866,248.079,0.796
+"Plasticity","moderator","PlasticityPlastic",138,0.093,-0.403,0.519,0.671,248.079,0.796
+"Location","moderator","Locationcaptivity",138,0.182,-0.394,0.612,0.787,248.833,1.55
+"Location","moderator","Locationdomestic",138,-0.02,-0.611,0.649,0.471,248.833,1.55
+"Location","moderator","Locationfield",138,0.263,-0.272,0.716,0.854,248.833,1.55
+"Location","moderator","Locationlab",138,0.186,-0.436,0.66,0.762,248.833,1.55
+"Season","moderator","Seasonbreeding",138,0.285,-0.297,0.745,0.834,246.632,-0.651
+"Season","moderator","Seasonchanging",138,-0.336,-0.79,0.387,0.17,246.632,-0.651
+"Season","moderator","Seasonnon-breeding",138,0.408,-0.315,0.845,0.859,246.632,-0.651
+"Season","moderator","Seasonyear round",138,0.215,-0.314,0.667,0.814,246.632,-0.651
+"Age","moderator","Ageboth",138,0.199,-0.642,0.827,0.672,249.741,2.458
+"Age","moderator","Agejuvenile",138,0.107,-0.498,0.686,0.618,249.741,2.458
+"Age","moderator","Agemature",138,0.2,-0.323,0.574,0.856,249.741,2.458
+"Vert_Invert","moderator","Vert_Invertinvertebrate",138,0.228,-0.511,0.786,0.725,247.426,0.144
+"Vert_Invert","moderator","Vert_Invertvertebrate",138,0.183,-0.524,0.754,0.752,247.426,0.144
+"Obs_vs_Exp","moderator","Obs_vs_ExpExp",138,0.197,-0.232,0.575,0.853,248.781,1.498
+"Obs_vs_Exp","moderator","Obs_vs_ExpObs",138,0.126,-0.384,0.626,0.679,248.781,1.498
+"rank_controlled","moderator","rank_controlledcontrolled",138,0.194,-0.235,0.589,0.851,248.677,1.394
+"rank_controlled","moderator","rank_controlleduncontrolled",138,0.146,-0.303,0.617,0.742,248.677,1.394
+"condition_measured","moderator","condition_measuredmeasured",138,0.209,-0.26,0.622,0.852,247.491,0.208
+"condition_measured","moderator","condition_measurednot measured",138,0.082,-0.402,0.583,0.638,247.491,0.208
+"age_controlled","moderator","age_controlledcontrolled",138,0.285,-0.261,0.709,0.877,247.337,0.054
+"age_controlled","moderator","age_controlleduncontrolled",138,0.164,-0.344,0.593,0.793,247.337,0.054
+"color_unknown_as_eumelanin","moderator","color_unknown_as_eumelanincarotenoid",138,0.184,-0.373,0.599,0.791,250.962,3.679
+"color_unknown_as_eumelanin","moderator","color_unknown_as_eumelanineumelanin",138,0.214,-0.269,0.63,0.842,250.962,3.679
+"color_unknown_as_eumelanin","moderator","color_unknown_as_eumelaninpheomelanin",138,0.071,-0.471,0.622,0.588,250.962,3.679
+"color_unknown_as_eumelanin","moderator","color_unknown_as_eumelaninstructural",138,0.027,-0.68,0.708,0.52,250.962,3.679
+"social rank controlled","subset pooled","(Intercept)",112,0.187,-0.228,0.551,0.871,195.391,NA
+"social rank controlled","subset color","colorcarotenoid",112,0.149,-0.263,0.517,0.792,200.656,5.266
+"social rank controlled","subset color","coloreumelanin",112,0.201,-0.176,0.567,0.879,200.656,5.266
+"social rank controlled","subset color","colorpheomelanin",112,0.034,-0.435,0.479,0.546,200.656,5.266
+"social rank controlled","subset color","colorstructural",112,-0.012,-0.642,0.623,0.488,200.656,5.266
+"social rank controlled","subset color","colorunknown",112,0.333,-0.127,0.695,0.925,200.656,5.266
+"condition measured","subset pooled","(Intercept)",97,0.219,-0.341,0.616,0.857,-1.652,NA
+"condition measured","subset color","colorcarotenoid",97,0.248,-0.317,0.661,0.841,2.414,4.066
+"condition measured","subset color","coloreumelanin",97,0.196,-0.368,0.611,0.806,2.414,4.066
+"condition measured","subset color","colorpheomelanin",97,0.725,-0.47,0.974,0.917,2.414,4.066
+"condition measured","subset color","colorstructural",97,0.023,-0.664,0.677,0.524,2.414,4.066
+"condition measured","subset color","colorunknown",97,0.167,-0.495,0.645,0.712,2.414,4.066
+"rank controlled and condition","subset pooled","(Intercept)",73,0.224,-0.315,0.641,0.865,16.611,NA
+"rank controlled and condition","subset color","colorcarotenoid",73,0.239,-0.314,0.697,0.856,16.872,0.261
+"rank controlled and condition","subset color","coloreumelanin",73,0.152,-0.371,0.64,0.77,16.872,0.261
+"rank controlled and condition","subset color","colorpheomelanin",73,0.708,-0.39,0.965,0.928,16.872,0.261
+"rank controlled and condition","subset color","colorstructural",73,-0.025,-0.673,0.581,0.478,16.872,0.261
+"rank controlled and condition","subset color","colorunknown",73,0.268,-0.343,0.741,0.836,16.872,0.261
+"age controlled","subset pooled","(Intercept)",26,0.382,-0.509,0.907,0.816,29.221,NA
+"age controlled","subset color","colorcarotenoid",26,0.47,-0.725,0.974,0.748,30.826,1.605
+"age controlled","subset color","coloreumelanin",26,0.321,-0.699,0.949,0.73,30.826,1.605
+"age controlled","subset color","colorpheomelanin",26,0.44,-0.93,0.978,0.714,30.826,1.605
+"age controlled","subset color","colorstructural",26,0.441,-0.943,0.989,0.666,30.826,1.605
+"rank, condition and age","subset pooled","(Intercept)",15,0.182,-0.326,0.629,0.809,15.101,NA
+"rank, condition and age","subset color","colorcarotenoid",15,0.297,-0.407,0.849,0.815,16.103,1.002
+"rank, condition and age","subset color","coloreumelanin",15,0.14,-0.536,0.742,0.678,16.103,1.002
+"rank, condition and age","subset color","colorstructural",15,0.175,-0.811,0.916,0.609,16.103,1.002

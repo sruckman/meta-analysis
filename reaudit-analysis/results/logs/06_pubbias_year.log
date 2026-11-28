@@ -1,0 +1,163 @@
+***************************************************************
+*                          Note:                              *
+*    force.ultrametric does not include a formal method to    *
+*    ultrametricize a tree & should only be used to coerce    *
+*   a phylogeny that fails is.ultrametric due to rounding --  *
+*    not as a substitute for formal rate-smoothing methods.   *
+***************************************************************
+
+====  main  ====
+  metafor year_c     slope = -0.0032 [-0.0135, 0.0072], p = 0.550
+  metafor sqrt_inv_n slope = -1.5348 [-3.0115, -0.0580], p = 0.042
+  Egger intercept = -2.871 (p = 0.001); trim-and-fill adds 62 effects
+
+====  main_plus_added  ====
+  metafor year_c     slope = -0.0020 [-0.0113, 0.0072], p = 0.664
+  metafor sqrt_inv_n slope = -1.0613 [-2.2033, 0.0807], p = 0.069
+  Egger intercept = -3.550 (p = 0.000); trim-and-fill adds 107 effects
+
+====  main_no_domestic  ====
+  metafor year_c     slope = 0.0002 [-0.0112, 0.0116], p = 0.976
+  metafor sqrt_inv_n slope = -1.1205 [-2.7765, 0.5355], p = 0.185
+  Egger intercept = -3.132 (p = 0.000); trim-and-fill adds 56 effects
+
+====  main_plus_added_no_domestic  ====
+  metafor year_c     slope = 0.0010 [-0.0090, 0.0110], p = 0.844
+  metafor sqrt_inv_n slope = -0.8120 [-2.0641, 0.4402], p = 0.204
+  Egger intercept = -3.761 (p = 0.000); trim-and-fill adds 101 effects
+
+Egger's regression on residuals and trim-and-fill
+                      dataset egger_intercept egger_intercept_p egger_slope
+1                        main          -2.871         6.795e-04      0.3797
+2             main_plus_added          -3.550         2.668e-10      0.4652
+3            main_no_domestic          -3.132         4.220e-04      0.4411
+4 main_plus_added_no_domestic          -3.761         5.516e-11      0.5218
+  egger_slope_p trimfill_k_added trimfill_side
+1     9.041e-04               62         FALSE
+2     3.960e-10              107         FALSE
+3     2.076e-04               56         FALSE
+4     6.122e-12              101         FALSE
+
+Year and sqrt(1/n) moderators (metafor)
+                       dataset             test      method       term
+1                         main publication year metafor (r)  intercept
+2                         main publication year metafor (r)     year_c
+3                         main        sqrt(1/n) metafor (r)  intercept
+4                         main        sqrt(1/n) metafor (r) sqrt_inv_n
+5              main_plus_added publication year metafor (r)  intercept
+6              main_plus_added publication year metafor (r)     year_c
+7              main_plus_added        sqrt(1/n) metafor (r)  intercept
+8              main_plus_added        sqrt(1/n) metafor (r) sqrt_inv_n
+9             main_no_domestic publication year metafor (r)  intercept
+10            main_no_domestic publication year metafor (r)     year_c
+11            main_no_domestic        sqrt(1/n) metafor (r)  intercept
+12            main_no_domestic        sqrt(1/n) metafor (r) sqrt_inv_n
+13 main_plus_added_no_domestic publication year metafor (r)  intercept
+14 main_plus_added_no_domestic publication year metafor (r)     year_c
+15 main_plus_added_no_domestic        sqrt(1/n) metafor (r)  intercept
+16 main_plus_added_no_domestic        sqrt(1/n) metafor (r) sqrt_inv_n
+     estimate     lower     upper       p
+1   0.1711115 -0.051572  0.393795 0.13206
+2  -0.0031505 -0.013475  0.007174 0.54978
+3   0.4497607  0.101004  0.798518 0.01148
+4  -1.5347514 -3.011456 -0.058047 0.04165
+5   0.1622698 -0.046143  0.370683 0.12700
+6  -0.0020460 -0.011284  0.007192 0.66425
+7   0.3517371  0.059245  0.644230 0.01843
+8  -1.0613353 -2.203349  0.080679 0.06853
+9   0.1535063 -0.058265  0.365277 0.15540
+10  0.0001733 -0.011218  0.011564 0.97622
+11  0.3501340 -0.019186  0.719454 0.06315
+12 -1.1204734 -2.776479  0.535532 0.18479
+13  0.1410353 -0.052329  0.334400 0.15285
+14  0.0010052 -0.009015  0.011026 0.84413
+15  0.2829097 -0.016643  0.582463 0.06416
+16 -0.8119515 -2.064071  0.440168 0.20374
+  MCMCglmm year_c     slope = -0.0012 [-0.0148, 0.0126]
+  MCMCglmm sqrt_inv_n slope = -2.3003 [-4.3825, -0.2091]
+  MCMCglmm year_c     slope = -0.0002 [-0.0133, 0.0125]
+  MCMCglmm sqrt_inv_n slope = -1.6539 [-3.2098, -0.1199]
+  MCMCglmm year_c     slope = 0.0024 [-0.0130, 0.0170]
+  MCMCglmm sqrt_inv_n slope = -1.8503 [-4.0458, 0.1163]
+  MCMCglmm year_c     slope = 0.0028 [-0.0092, 0.0159]
+  MCMCglmm sqrt_inv_n slope = -1.3810 [-3.0254, 0.1290]
+
+Year and sqrt(1/n) moderators
+                       dataset             test                    method
+1                         main publication year               metafor (r)
+2                         main publication year               metafor (r)
+3                         main        sqrt(1/n)               metafor (r)
+4                         main        sqrt(1/n)               metafor (r)
+5              main_plus_added publication year               metafor (r)
+6              main_plus_added publication year               metafor (r)
+7              main_plus_added        sqrt(1/n)               metafor (r)
+8              main_plus_added        sqrt(1/n)               metafor (r)
+9             main_no_domestic publication year               metafor (r)
+10            main_no_domestic publication year               metafor (r)
+11            main_no_domestic        sqrt(1/n)               metafor (r)
+12            main_no_domestic        sqrt(1/n)               metafor (r)
+13 main_plus_added_no_domestic publication year               metafor (r)
+14 main_plus_added_no_domestic publication year               metafor (r)
+15 main_plus_added_no_domestic        sqrt(1/n)               metafor (r)
+16 main_plus_added_no_domestic        sqrt(1/n)               metafor (r)
+17                        main publication year MCMCglmm (Fisher Z, full)
+18                        main publication year MCMCglmm (Fisher Z, full)
+19                        main        sqrt(1/n) MCMCglmm (Fisher Z, full)
+20                        main        sqrt(1/n) MCMCglmm (Fisher Z, full)
+21             main_plus_added publication year MCMCglmm (Fisher Z, full)
+22             main_plus_added publication year MCMCglmm (Fisher Z, full)
+23             main_plus_added        sqrt(1/n) MCMCglmm (Fisher Z, full)
+24             main_plus_added        sqrt(1/n) MCMCglmm (Fisher Z, full)
+25            main_no_domestic publication year MCMCglmm (Fisher Z, full)
+26            main_no_domestic publication year MCMCglmm (Fisher Z, full)
+27            main_no_domestic        sqrt(1/n) MCMCglmm (Fisher Z, full)
+28            main_no_domestic        sqrt(1/n) MCMCglmm (Fisher Z, full)
+29 main_plus_added_no_domestic publication year MCMCglmm (Fisher Z, full)
+30 main_plus_added_no_domestic publication year MCMCglmm (Fisher Z, full)
+31 main_plus_added_no_domestic        sqrt(1/n) MCMCglmm (Fisher Z, full)
+32 main_plus_added_no_domestic        sqrt(1/n) MCMCglmm (Fisher Z, full)
+         term   estimate     lower     upper       p
+1   intercept  0.1711000 -0.051570  0.393800 0.13210
+2      year_c -0.0031500 -0.013470  0.007174 0.54980
+3   intercept  0.4498000  0.101000  0.798500 0.01148
+4  sqrt_inv_n -1.5350000 -3.011000 -0.058050 0.04165
+5   intercept  0.1623000 -0.046140  0.370700 0.12700
+6      year_c -0.0020460 -0.011280  0.007192 0.66420
+7   intercept  0.3517000  0.059240  0.644200 0.01843
+8  sqrt_inv_n -1.0610000 -2.203000  0.080680 0.06853
+9   intercept  0.1535000 -0.058260  0.365300 0.15540
+10     year_c  0.0001733 -0.011220  0.011560 0.97620
+11  intercept  0.3501000 -0.019190  0.719500 0.06315
+12 sqrt_inv_n -1.1200000 -2.776000  0.535500 0.18480
+13  intercept  0.1410000 -0.052330  0.334400 0.15280
+14     year_c  0.0010050 -0.009015  0.011030 0.84410
+15  intercept  0.2829000 -0.016640  0.582500 0.06416
+16 sqrt_inv_n -0.8120000 -2.064000  0.440200 0.20370
+17  intercept  0.1855000 -0.264100  0.703300 0.33600
+18     year_c -0.0011810 -0.014810  0.012570 0.87120
+19  intercept  0.6100000 -0.080070  1.208000 0.06080
+20 sqrt_inv_n -2.3000000 -4.382000 -0.209100 0.04240
+21  intercept  0.1841000 -0.351900  0.726700 0.38960
+22     year_c -0.0002241 -0.013350  0.012470 0.97680
+23  intercept  0.4864000 -0.179600  1.120000 0.12160
+24 sqrt_inv_n -1.6540000 -3.210000 -0.119900 0.03840
+25  intercept  0.1576000 -0.557300  0.843700 0.52880
+26     year_c  0.0023730 -0.013020  0.016990 0.75920
+27  intercept  0.4863000 -0.286300  1.281000 0.19920
+28 sqrt_inv_n -1.8500000 -4.046000  0.116300 0.08560
+29  intercept  0.1589000 -0.606600  0.996300 0.65040
+30     year_c  0.0027870 -0.009216  0.015880 0.65840
+31  intercept  0.3915000 -0.418200  1.303000 0.34720
+32 sqrt_inv_n -1.3810000 -3.025000  0.129000 0.08480
+
+Egger's regression on residuals and trim-and-fill
+                      dataset egger_intercept egger_intercept_p egger_slope
+1                        main          -2.871         6.795e-04      0.3797
+2             main_plus_added          -3.550         2.668e-10      0.4652
+3            main_no_domestic          -3.132         4.220e-04      0.4411
+4 main_plus_added_no_domestic          -3.761         5.516e-11      0.5218
+  egger_slope_p trimfill_k_added trimfill_side
+1     9.041e-04               62         FALSE
+2     3.960e-10              107         FALSE
+3     2.076e-04               56         FALSE
+4     6.122e-12              101         FALSE

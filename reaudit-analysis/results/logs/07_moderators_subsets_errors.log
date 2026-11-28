@@ -1,0 +1,19 @@
+Warning message:
+package 'ape' was built under R version 4.5.3 
+Loading required package: maps
+Warning messages:
+1: package 'phytools' was built under R version 4.5.3 
+2: package 'maps' was built under R version 4.5.3 
+Loading required package: Matrix
+Loading required package: metadat
+Loading required package: numDeriv
+
+Loading the 'metafor' package (version 5.2-1). For an
+introduction to the package please type: help(metafor)
+
+Warning messages:
+1: package 'metafor' was built under R version 4.5.3 
+2: package 'metadat' was built under R version 4.5.3 
+Loading required package: coda
+Warning message:
+package 'MCMCglmm' was built under R version 4.5.3 

@@ -1,0 +1,5 @@
+"method","r","lower","upper","I2_total"
+"Raw r + metafor",0.173,-0.0417,0.388,90.9
+"Fisher's Z + metafor",0.212,-0.0898,0.479,92.7
+"Fisher's Z + MCMCglmm",0.188,-0.281,0.592,94.5
+"Raw r + MCMCglmm",0.17,-0.197,0.557,93.2

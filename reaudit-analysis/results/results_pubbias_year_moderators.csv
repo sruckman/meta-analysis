@@ -1,0 +1,33 @@
+"dataset","test","method","term","estimate","lower","upper","p"
+"main","publication year","metafor (r)","intercept",0.1711,-0.05157,0.3938,0.1321
+"main","publication year","metafor (r)","year_c",-0.00315,-0.01347,0.007174,0.5498
+"main","sqrt(1/n)","metafor (r)","intercept",0.4498,0.101,0.7985,0.01148
+"main","sqrt(1/n)","metafor (r)","sqrt_inv_n",-1.535,-3.011,-0.05805,0.04165
+"main_plus_added","publication year","metafor (r)","intercept",0.1623,-0.04614,0.3707,0.127
+"main_plus_added","publication year","metafor (r)","year_c",-0.002046,-0.01128,0.007192,0.6642
+"main_plus_added","sqrt(1/n)","metafor (r)","intercept",0.3517,0.05924,0.6442,0.01843
+"main_plus_added","sqrt(1/n)","metafor (r)","sqrt_inv_n",-1.061,-2.203,0.08068,0.06853
+"main_no_domestic","publication year","metafor (r)","intercept",0.1535,-0.05826,0.3653,0.1554
+"main_no_domestic","publication year","metafor (r)","year_c",0.0001733,-0.01122,0.01156,0.9762
+"main_no_domestic","sqrt(1/n)","metafor (r)","intercept",0.3501,-0.01919,0.7195,0.06315
+"main_no_domestic","sqrt(1/n)","metafor (r)","sqrt_inv_n",-1.12,-2.776,0.5355,0.1848
+"main_plus_added_no_domestic","publication year","metafor (r)","intercept",0.141,-0.05233,0.3344,0.1528
+"main_plus_added_no_domestic","publication year","metafor (r)","year_c",0.001005,-0.009015,0.01103,0.8441
+"main_plus_added_no_domestic","sqrt(1/n)","metafor (r)","intercept",0.2829,-0.01664,0.5825,0.06416
+"main_plus_added_no_domestic","sqrt(1/n)","metafor (r)","sqrt_inv_n",-0.812,-2.064,0.4402,0.2037
+"main","publication year","MCMCglmm (Fisher Z, full)","intercept",0.1855,-0.2641,0.7033,0.336
+"main","publication year","MCMCglmm (Fisher Z, full)","year_c",-0.001181,-0.01481,0.01257,0.8712
+"main","sqrt(1/n)","MCMCglmm (Fisher Z, full)","intercept",0.61,-0.08007,1.208,0.0608
+"main","sqrt(1/n)","MCMCglmm (Fisher Z, full)","sqrt_inv_n",-2.3,-4.382,-0.2091,0.0424
+"main_plus_added","publication year","MCMCglmm (Fisher Z, full)","intercept",0.1841,-0.3519,0.7267,0.3896
+"main_plus_added","publication year","MCMCglmm (Fisher Z, full)","year_c",-0.0002241,-0.01335,0.01247,0.9768
+"main_plus_added","sqrt(1/n)","MCMCglmm (Fisher Z, full)","intercept",0.4864,-0.1796,1.12,0.1216
+"main_plus_added","sqrt(1/n)","MCMCglmm (Fisher Z, full)","sqrt_inv_n",-1.654,-3.21,-0.1199,0.0384
+"main_no_domestic","publication year","MCMCglmm (Fisher Z, full)","intercept",0.1576,-0.5573,0.8437,0.5288
+"main_no_domestic","publication year","MCMCglmm (Fisher Z, full)","year_c",0.002373,-0.01302,0.01699,0.7592
+"main_no_domestic","sqrt(1/n)","MCMCglmm (Fisher Z, full)","intercept",0.4863,-0.2863,1.281,0.1992
+"main_no_domestic","sqrt(1/n)","MCMCglmm (Fisher Z, full)","sqrt_inv_n",-1.85,-4.046,0.1163,0.0856
+"main_plus_added_no_domestic","publication year","MCMCglmm (Fisher Z, full)","intercept",0.1589,-0.6066,0.9963,0.6504
+"main_plus_added_no_domestic","publication year","MCMCglmm (Fisher Z, full)","year_c",0.002787,-0.009216,0.01588,0.6584
+"main_plus_added_no_domestic","sqrt(1/n)","MCMCglmm (Fisher Z, full)","intercept",0.3915,-0.4182,1.303,0.3472
+"main_plus_added_no_domestic","sqrt(1/n)","MCMCglmm (Fisher Z, full)","sqrt_inv_n",-1.381,-3.025,0.129,0.0848

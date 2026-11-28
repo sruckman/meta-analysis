@@ -1,0 +1,5 @@
+"method","egger_intercept","egger_intercept_p","egger_slope","egger_slope_p","trimfill_added"
+"Raw r + metafor",-2.87,0.00068,0.38,0.000904,62
+"Fisher's Z + metafor",-1.16,0.245,0.134,0.426,42
+"Fisher's Z + MCMCglmm",-1.16,0.245,0.159,0.343,42
+"Raw r + MCMCglmm",-2.87,0.00068,0.383,0.000825,62

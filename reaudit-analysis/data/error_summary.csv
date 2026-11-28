@@ -1,6 +1,6 @@
 measure,count
-Studies audited,76
-Studies with no error,24
+Studies audited,75
+Studies with no error,23
 Studies with at least one error,52
   with a sign error,15
   with a statistic/value/behavior error,24
