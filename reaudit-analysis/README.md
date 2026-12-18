@@ -36,6 +36,7 @@ Effects found during re-extraction that were not in the original dataset appear 
 - `corrected_dataset_sensitivity_additions.csv`: 101 effects found during re-extraction that were not in the original dataset. Same columns. Used only in the sensitivity analyses.
 - `error_breakdown_by_study.csv`: one row per study (76), with the error types found and what changed.
 - `error_summary.csv`: counts of studies and rows by error type.
+- `sanchez-tojar2018/`: `Meta1.csv` to `Meta4.csv` from Sánchez-Tójar et al. (2018, eLife 7:e37385; OSF https://osf.io/cwkxb/). Only `Meta1.csv` is used: the 20 published house sparrow effects calculated from reported statistics (12 papers), added in the sparrow sensitivity analysis.
 
 ### `scripts/`
 
@@ -52,9 +53,11 @@ Run in order. Each script reads the outputs of the one before it.
 - `07_moderators_subsets.R`: reruns the 2024 moderator and subset analyses. Single moderators one at a time (aggression type, sex, plasticity, location, season, age, vertebrate vs invertebrate, observational vs experimental, social rank controlled, condition measured, age controlled, and color with unknown recoded as eumelanin) and the 2024 subsets (studies controlling for social rank, condition, both, age, or all three), each with a color-class test. metafor for all four datasets; MCMCglmm with DIC for the main dataset. Geographic location is not rerun (about 70 levels, nearly one per study), and the 2024 two-way moderator combinations are not repeated.
 - `09_small_study_check.R`: follow-up to 06. Tests whether the small-study effect is explained by statistic type, by comparing the sqrt(1/n) slope with and without statistic type in the model. metafor only.
 - `10_figures.R`: Figure 2 (every effect size by taxonomic class, with pooled estimates; one version per dataset) and Figure 3 (funnel plots with trim-and-fill: metafor residuals on r, and MCMCglmm residuals on Fisher's Z), in the 2024 style. Writes to `figures/`.
-- `11_summary_figure.R`: one forest plot of every pooled estimate: Ruckman et al. (2024) and Sánchez-Tójar and D'Amelio (2026) as published, and this re-audit (four datasets, two methods).
+- `11_summary_figure.R`: one forest plot of every pooled estimate: Ruckman et al. (2024) and Sánchez-Tójar and D'Amelio (2026) as published, and this re-audit (four datasets, two methods, plus the two house sparrow datasets once `14` has been run).
 - `12_four_methods.R`: four-method comparison on the main dataset (Fisher's Z or raw r, each in MCMCglmm or metafor): pooled estimate and I², estimate by statistic type, Egger's regression with trim-and-fill, and the sqrt(1/n) test.
 - `13_hypothesis_tests.R`: direct tests of the two mechanisms in the 2024 Introduction. Melanocortin pleiotropy: eumelanin vs all other color classes (and with unknown recoded as eumelanin). Carotenoid condition dependence: condition measured vs not within carotenoid effects, and the carotenoid x condition interaction. metafor only.
+- `14_sparrow_sensitivity.R`: adds the 20 published house sparrow effects from Sánchez-Tójar et al. (2018) to the main and main + added datasets. Pooled estimate in metafor and full-chain MCMCglmm, plus the sparrow effects alone. Writes `results_sparrow_sensitivity.csv`.
+- `15_sparrow_hypothesis_tests.R`: repeats the `13` eumelanin test on the two house sparrow datasets (the bib is coded eumelanin). Writes `results_sparrow_hypothesis_tests.csv`.
 - `run_overnight.R`: runs 08, then starts 06 and 07 as two background R processes in parallel, with logs in `results/logs/`.
 - `08_heterogeneity.R`: I² by level (phylogeny, study, effect), total I² and phylogenetic signal (H²) from the saved MCMCglmm models, following Nakagawa and Santos (2012).
 
@@ -122,6 +125,9 @@ source("reaudit-analysis/scripts/10_figures.R")
 source("reaudit-analysis/scripts/11_summary_figure.R")
 source("reaudit-analysis/scripts/12_four_methods.R")
 source("reaudit-analysis/scripts/13_hypothesis_tests.R")
+source("reaudit-analysis/scripts/14_sparrow_sensitivity.R")
+source("reaudit-analysis/scripts/15_sparrow_hypothesis_tests.R")
+source("reaudit-analysis/scripts/11_summary_figure.R")  # rerun to add the sparrow rows to Figure 1
 ```
 
 Full MCMC chains run for 5,000,000 iterations with a 2,500,000 burn-in and a thinning interval of 1,000. That gives about 2,500 samples per model. Each full-chain model takes roughly 20 to 40 minutes. Set `CHAIN_LENGTH <- "short"` at the top of `02` and `03` for a quick check (500,000 iterations). Short runs save their models with a `_short` suffix, but they overwrite the results CSVs.
