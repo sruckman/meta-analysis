@@ -119,6 +119,8 @@ for (nm in sets) {
   fig2(nm); dev.off()
   png(file.path(FIG_DIR, paste0("figure2_effects_by_class_", nm, ".png")), width = 10, height = h, units = "in", res = 300)
   fig2(nm); dev.off()
+  tiff(file.path(FIG_DIR, paste0("figure2_effects_by_class_", nm, ".tif")), width = 10, height = h, units = "in", res = 300, compression = "lzw")
+  fig2(nm); dev.off()
   cat("Figure 2 written for", nm, "\n")
 }
 
@@ -161,4 +163,5 @@ fig3 <- function() {
 }
 pdf(file.path(FIG_DIR, "figure3_funnel_main.pdf"), width = 12, height = 6); fig3(); dev.off()
 png(file.path(FIG_DIR, "figure3_funnel_main.png"), width = 12, height = 6, units = "in", res = 300); fig3(); dev.off()
+tiff(file.path(FIG_DIR, "figure3_funnel_main.tif"), width = 12, height = 6, units = "in", res = 300, compression = "lzw"); fig3(); dev.off()
 cat("Figure 3 written. Trim-and-fill added:", tfA$k0, "(metafor r),", tfB$k0, "(MCMCglmm Fisher's Z)\n")

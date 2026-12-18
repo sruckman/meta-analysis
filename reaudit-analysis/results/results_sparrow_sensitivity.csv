@@ -1,0 +1,8 @@
+"dataset","method","k","studies","species","r","lower","upper","p","PI_lower","PI_upper","I2_total","P_r_gt_0","ESS"
+"main","metafor rma.mv (r, phylo)",138,69,52,0.173,-0.042,0.388,0.114,-0.699,1.045,90.933,NA,NA
+"main_plus_sparrows","metafor rma.mv (r, phylo)",158,81,52,0.173,-0.014,0.36,0.071,-0.679,1.024,90.569,NA,NA
+"main_plus_added","metafor rma.mv (r, phylo)",239,69,52,0.163,-0.04,0.366,0.115,-0.675,1.002,90.696,NA,NA
+"main_plus_added_plus_sparrows","metafor rma.mv (r, phylo)",259,81,52,0.16,-0.013,0.332,0.07,-0.663,0.982,90.438,NA,NA
+"sparrows_only","metafor rma.mv (r, study + effect)",20,12,1,0.472,0.333,0.611,0,0.045,0.899,NA,NA,NA
+"main_plus_sparrows","MCMCglmm (Fisher Z, full chain)",158,81,52,0.211,-0.459,0.703,NA,NA,NA,NA,0.81,2500
+"main_plus_added_plus_sparrows","MCMCglmm (Fisher Z, full chain)",259,81,52,0.221,-0.412,0.775,NA,NA,NA,NA,0.776,2500

@@ -54,14 +54,15 @@ Run in order. Each script reads the outputs of the one before it.
 - `10_figures.R`: Figure 2 (every effect size by taxonomic class, with pooled estimates; one version per dataset) and Figure 3 (funnel plots with trim-and-fill: metafor residuals on r, and MCMCglmm residuals on Fisher's Z), in the 2024 style. Writes to `figures/`.
 - `11_summary_figure.R`: one forest plot of every pooled estimate: Ruckman et al. (2024) and Sánchez-Tójar and D'Amelio (2026) as published, and this re-audit (four datasets, two methods).
 - `12_four_methods.R`: four-method comparison on the main dataset (Fisher's Z or raw r, each in MCMCglmm or metafor): pooled estimate and I², estimate by statistic type, Egger's regression with trim-and-fill, and the sqrt(1/n) test.
+- `13_hypothesis_tests.R`: direct tests of the two mechanisms in the 2024 Introduction. Melanocortin pleiotropy: eumelanin vs all other color classes (and with unknown recoded as eumelanin). Carotenoid condition dependence: condition measured vs not within carotenoid effects, and the carotenoid x condition interaction. metafor only.
 - `run_overnight.R`: runs 08, then starts 06 and 07 as two background R processes in parallel, with logs in `results/logs/`.
 - `08_heterogeneity.R`: I² by level (phylogeny, study, effect), total I² and phylogenetic signal (H²) from the saved MCMCglmm models, following Nakagawa and Santos (2012).
 
 ### `figures/`
 
-- `figure2_effects_by_class_<dataset>.pdf/.png`: Figure 2 for each dataset (`main` is the paper figure).
-- `figure3_funnel_main.pdf/.png`: Figure 3.
-- `figure_summary_all_estimates.pdf/.png`: all pooled estimates compared.
+- `figure2_effects_by_class_<dataset>.pdf/.png/.tif`: Figure 2 for each dataset (`main` is the paper figure).
+- `figure3_funnel_main.pdf/.png/.tif`: Figure 3.
+- `figure_summary_all_estimates.pdf/.png/.tif`: all pooled estimates compared.
 
 ### `results/`
 
@@ -120,6 +121,7 @@ source("reaudit-analysis/scripts/09_small_study_check.R")
 source("reaudit-analysis/scripts/10_figures.R")
 source("reaudit-analysis/scripts/11_summary_figure.R")
 source("reaudit-analysis/scripts/12_four_methods.R")
+source("reaudit-analysis/scripts/13_hypothesis_tests.R")
 ```
 
 Full MCMC chains run for 5,000,000 iterations with a 2,500,000 burn-in and a thinning interval of 1,000. That gives about 2,500 samples per model. Each full-chain model takes roughly 20 to 40 minutes. Set `CHAIN_LENGTH <- "short"` at the top of `02` and `03` for a quick check (500,000 iterations). Short runs save their models with a `_short` suffix, but they overwrite the results CSVs.

@@ -10,3 +10,7 @@
 "This re-audit","Main, no domesticated/non-visual (MCMCglmm), k = 125",0.162,-0.567,0.686
 "This re-audit","Main + added, no domesticated/non-visual (metafor), k = 225",0.142,-0.053,0.337
 "This re-audit","Main + added, no domesticated/non-visual (MCMCglmm), k = 225",0.163,-0.591,0.782
+"This re-audit","Main + house sparrows (metafor), k = 158",0.173,-0.014,0.36
+"This re-audit","Main + house sparrows (MCMCglmm), k = 158",0.211,-0.459,0.703
+"This re-audit","Main + added + house sparrows (metafor), k = 259",0.16,-0.013,0.332
+"This re-audit","Main + added + house sparrows (MCMCglmm), k = 259",0.221,-0.412,0.775

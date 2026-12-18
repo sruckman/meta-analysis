@@ -1,0 +1,7 @@
+"dataset","test","term","k","estimate","lower","upper","p"
+"main_plus_sparrows","A. eumelanin vs other","eumelanin minus other",158,0.018,-0.17,0.207,0.849
+"main_plus_sparrows","A. eumelanin (incl. unknown) vs other","eumelanin minus other",158,0.019,-0.173,0.21,0.85
+"main_plus_sparrows","B1. carotenoid: condition","measured minus not measured",37,0.265,-0.136,0.666,0.195
+"main_plus_added_plus_sparrows","A. eumelanin vs other","eumelanin minus other",259,0.017,-0.154,0.189,0.841
+"main_plus_added_plus_sparrows","A. eumelanin (incl. unknown) vs other","eumelanin minus other",259,0.03,-0.146,0.205,0.739
+"main_plus_added_plus_sparrows","B1. carotenoid: condition","measured minus not measured",69,0.273,-0.044,0.591,0.091
